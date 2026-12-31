@@ -1,0 +1,1 @@
+{"mcpServers":{"access-mcp":{"args":["/absolute/path/to/access-mcp/dist/index.js"],"command":"node"}}}
